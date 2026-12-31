@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Android project ZIP
         run: |
-          unzip -q AutoPost-Android-Project.zip -d extracted
+          unzip -q AutoPost-Android-Project(1).zip -d extracted
           test -f extracted/AutoPost/settings.gradle.kts
           cp -a extracted/AutoPost/. .
 
